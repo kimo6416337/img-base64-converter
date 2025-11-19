@@ -15,6 +15,10 @@
 
 ## **🚀 快速開始**
 
+### **線上預覽**
+
+https://kimo6416337.github.io/img-base64-converter/
+
 ### **本地端執行**
 
 此專案為純靜態網頁，不需要安裝任何後端環境 (如 Node.js, Python)。
